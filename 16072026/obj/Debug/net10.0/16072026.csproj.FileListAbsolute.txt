@@ -1,0 +1,14 @@
+C:\Users\whomail\Desktop\cs_projects\16072026\bin\Debug\net10.0\16072026.exe
+C:\Users\whomail\Desktop\cs_projects\16072026\bin\Debug\net10.0\16072026.deps.json
+C:\Users\whomail\Desktop\cs_projects\16072026\bin\Debug\net10.0\16072026.runtimeconfig.json
+C:\Users\whomail\Desktop\cs_projects\16072026\bin\Debug\net10.0\16072026.dll
+C:\Users\whomail\Desktop\cs_projects\16072026\bin\Debug\net10.0\16072026.pdb
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.AssemblyInfoInputs.cache
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.AssemblyInfo.cs
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.csproj.CoreCompileInputs.cache
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.dll
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\refint\16072026.dll
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.pdb
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\16072026.genruntimeconfig.cache
+C:\Users\whomail\Desktop\cs_projects\16072026\obj\Debug\net10.0\ref\16072026.dll
